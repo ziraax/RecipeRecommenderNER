@@ -1,0 +1,8 @@
+.venv
+
+data
+
+recipe_smart_data.parquet
+
+ner_results
+saved_ner_model
